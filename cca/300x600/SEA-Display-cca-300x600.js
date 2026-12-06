@@ -735,7 +735,7 @@ if (reversed == null) { reversed = false; }
 	this.instance.setTransform(200.85,211);
 	this.instance._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(59).to({_off:false},0).to({scaleX:1.15,scaleY:1.15,x:200.8,y:210.95},3).to({scaleX:1,scaleY:1,x:200.85,y:211},4,cjs.Ease.quadOut).wait(5));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(30).to({_off:false},0).to({scaleX:1.15,scaleY:1.15,x:200.8,y:210.95},3).to({scaleX:1,scaleY:1,x:200.85,y:211},4,cjs.Ease.quadOut).wait(34));
 
 	// BODY
 	this.instance_1 = new lib.BODY();
