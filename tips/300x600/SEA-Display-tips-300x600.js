@@ -1331,7 +1331,7 @@ if (reversed == null) { reversed = false; }
 
 	// PIC_border
 	this.shape_1 = new cjs.Shape();
-	this.shape_1.graphics.f().s("#044B1B").ss(2,0,1).p("A3bO+MAu3AAAA3bu9MAu3AAA");
+	this.shape_1.graphics.f().s("#044B1B").ss(2,0,1).p("A3bu9MAu3AAAA3bO+MAu3AAA");
 	this.shape_1.setTransform(150,220.75);
 
 	this.timeline.addTween(cjs.Tween.get(this.shape_1).wait(240));
@@ -1348,14 +1348,14 @@ if (reversed == null) { reversed = false; }
 	this.instance_1.alpha = 0;
 	this.instance_1._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(59).to({_off:false},0).to({alpha:1},12,cjs.Ease.quadOut).wait(169));
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(29).to({_off:false},0).to({alpha:1},12,cjs.Ease.quadOut).wait(199));
 
 	// CTA
 	this.instance_2 = new lib.CTA();
 	this.instance_2.setTransform(150,484.45);
 	this.instance_2._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(119).to({_off:false},0).to({scaleX:1.15,scaleY:1.15},3,cjs.Ease.quadOut).to({scaleX:1,scaleY:1},4,cjs.Ease.quadOut).wait(114));
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(59).to({_off:false},0).to({scaleX:1.15,scaleY:1.15},3,cjs.Ease.quadOut).to({scaleX:1,scaleY:1},4,cjs.Ease.quadOut).wait(174));
 
 	// LOGO
 	this.instance_3 = new lib.LOGOai("synched",0);
