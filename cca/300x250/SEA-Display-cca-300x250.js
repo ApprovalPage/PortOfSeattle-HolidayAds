@@ -942,11 +942,9 @@ if (reversed == null) { reversed = false; }
 
 	// HEAD
 	this.instance_2 = new lib.HEAD();
-	this.instance_2.setTransform(110,96.9,1,1,0,0,0,120,76.9);
-	this.instance_2.alpha = 0;
-	this.instance_2._off = true;
+	this.instance_2.setTransform(150,96.9,1,1,0,0,0,120,76.9);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(60).to({_off:false},0).to({x:150,alpha:1},12,cjs.Ease.quadOut).wait(58));
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(130));
 
 	// LOGO
 	this.instance_3 = new lib.LOGOai("synched",0);
