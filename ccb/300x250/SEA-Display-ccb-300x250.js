@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"SEA_Display_ccb_300x250_atlas_NP_1", frames: [[0,0,600,500]]}
+		{name:"SEA_Display_ccb_300x250_atlas_NP_1", frames: [[0,0,600,503]]}
 ];
 
 
@@ -69,7 +69,7 @@ if (reversed == null) { reversed = false; }
 
 	this._renderFirstFrame();
 
-}).prototype = getMCSymbolPrototype(lib.PIC_1, new cjs.Rectangle(-150,-125,300,250), null);
+}).prototype = getMCSymbolPrototype(lib.PIC_1, new cjs.Rectangle(-150,-125,300,251.5), null);
 
 
 (lib.LOGOai = function(mode,startPosition,loop,reversed) {
@@ -942,11 +942,9 @@ if (reversed == null) { reversed = false; }
 
 	// HEAD
 	this.instance_2 = new lib.HEAD();
-	this.instance_2.setTransform(110,96.9,1,1,0,0,0,120,76.9);
-	this.instance_2.alpha = 0;
-	this.instance_2._off = true;
+	this.instance_2.setTransform(150,96.9,1,1,0,0,0,120,76.9);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(60).to({_off:false},0).to({x:150,alpha:1},12,cjs.Ease.quadOut).wait(58));
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(130));
 
 	// LOGO
 	this.instance_3 = new lib.LOGOai("synched",0);
@@ -972,7 +970,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(140,124.5,160.5,126);
+p.nominalBounds = new cjs.Rectangle(140,124.5,160.5,127);
 // library properties:
 lib.properties = {
 	id: '2F49D00C20C940BA9B927F9153DA0B39',
