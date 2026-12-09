@@ -373,94 +373,58 @@ if (reversed == null) { reversed = false; }
 
 	// CTA_ai
 	this.shape = new cjs.Shape();
-	this.shape.graphics.f("#14431F").s().p("AghBNQgOgGgJgMQgHgNgBgQIAvAAQAAAFADAEQACADADACQAGACAEABQADgBAFgCQAEgBACgDQACgDAAgEQAAgGgDgDQgDgDgGgDIgPgDQgPgEgLgFQgJgEgJgJQgHgKAAgQQAAgQAHgKQAIgMAOgFQANgHATAAQASAAAOAHQAMAFAIAMQAHAMAAAQIgtAAQAAgIgDgDQgGgFgFAAQgIABgEADQgDADAAAFQgBAGAEACQAEAFAFABIAPAEIAbAIQALAGAHAIQAHAKABAQQgBAPgHAOQgIAMgPAGQgOAFgTABQgVAAgNgHg");
-	this.shape.setTransform(411.3,26.45);
+	this.shape.graphics.f("#14431F").s().p("AAfBPIgfhOIgeBOIgmAAIgyidIAwAAIAaBaIAlhZIAPAAIAmBZIAZhaIAwAAIgyCdg");
+	this.shape.setTransform(342.625,26.45);
 
 	this.shape_1 = new cjs.Shape();
-	this.shape_1.graphics.f("#14431F").s().p("AhABPIAAidIBGAAQAQgBAOAIQANAGAIAPQAIANAAAQQAAASgIALQgIAOgNAHQgNAHgRAAIgaAAIAAArgAgUAAIATAAQAFAAAFgCQAFgDADgFQACgFAAgFQAAgHgCgEQgDgFgFgDQgGgCgEAAIgTAAg");
-	this.shape_1.setTransform(397.3,26.45);
+	this.shape_1.graphics.f("#14431F").s().p("Ag0BPIAAidIBnAAIAAAkIg7AAIAAAZIA1AAIAAAhIg1AAIAAAbIA9AAIAAAkg");
+	this.shape_1.setTransform(324.525,26.45);
 
 	this.shape_2 = new cjs.Shape();
-	this.shape_2.graphics.f("#14431F").s().p("AgVBPIAAidIArAAIAACdg");
-	this.shape_2.setTransform(385.575,26.45);
+	this.shape_2.graphics.f("#14431F").s().p("AAkBPIhBhXIAABXIgqAAIAAidIAmAAIA/BUIAAhUIAqAAIAACdg");
+	this.shape_2.setTransform(309.075,26.45);
 
 	this.shape_3 = new cjs.Shape();
-	this.shape_3.graphics.f("#14431F").s().p("AgVBPIAAh3IgsAAIAAgmICDAAIAAAmIgsAAIAAB3g");
-	this.shape_3.setTransform(374.8,26.45);
+	this.shape_3.graphics.f("#14431F").s().p("AghBNQgOgGgJgMQgHgNAAgQIAuAAQAAAFACAEQADADAEACQAFACADABQAEgBAFgCQAEgBACgDQACgDAAgEQAAgGgDgDQgDgDgGgDIgPgDQgOgEgMgFQgKgEgIgJQgHgKAAgQQAAgRAHgJQAIgMANgFQAPgHASAAQASAAANAHQANAFAIAMQAHAMAAAQIgtAAQAAgIgEgDQgFgFgFAAQgIABgEADQgEADAAAFQAAAGAEACQAEAFAFABIAOAEIAbAIQALAGAHAIQAIAKAAAQQAAARgIAMQgHAMgPAGQgPAFgTABQgUAAgNgHg");
+	this.shape_3.setTransform(288.475,26.45);
 
 	this.shape_4 = new cjs.Shape();
-	this.shape_4.graphics.f("#14431F").s().p("AgyBPIAAidIAsAAIAAB2IA5AAIAAAng");
-	this.shape_4.setTransform(358.7,26.45);
+	this.shape_4.graphics.f("#14431F").s().p("AgRAQQAHAAAFgFQAEgGAAgGIgSAAIAAgkIAnAAIAAAhQAAARgLALQgJAMgRACg");
+	this.shape_4.setTransform(278.375,22.175);
 
 	this.shape_5 = new cjs.Shape();
-	this.shape_5.graphics.f("#14431F").s().p("Ag0BPIAAidIBnAAIAAAkIg7AAIAAAZIA1AAIAAAhIg1AAIAAAbIA9AAIAAAkg");
-	this.shape_5.setTransform(345.9,26.45);
+	this.shape_5.graphics.f("#14431F").s().p("AgVBPIAAh3IgtAAIAAgmICFAAIAAAmIgtAAIAAB3g");
+	this.shape_5.setTransform(268.3,26.45);
 
 	this.shape_6 = new cjs.Shape();
-	this.shape_6.graphics.f("#14431F").s().p("AgTBPIg/idIAzAAIAfBfIAghfIAzAAIg/Cdg");
-	this.shape_6.setTransform(330.8,26.45);
+	this.shape_6.graphics.f("#14431F").s().p("AAlBPIgJgaIg4AAIgKAaIgvAAIBAidIArAAIBACdgAgTAVIAmAAIgTgzg");
+	this.shape_6.setTransform(254.4,26.45);
 
 	this.shape_7 = new cjs.Shape();
-	this.shape_7.graphics.f("#14431F").s().p("AAmBPIgKgaIg5AAIgJAaIgvAAIBAidIArAAIBACdgAgTAVIAmAAIgTgzg");
-	this.shape_7.setTransform(315.875,26.45);
+	this.shape_7.graphics.f("#14431F").s().p("AAZBPIAAg8IgxAAIAAA8IgsAAIAAidIAsAAIAAA5IAxAAIAAg5IAsAAIAACdg");
+	this.shape_7.setTransform(237.425,26.45);
 
 	this.shape_8 = new cjs.Shape();
-	this.shape_8.graphics.f("#14431F").s().p("AASBPIgXgwIgSAAIAAAwIgrAAIAAidIBEAAQASAAAOAGQAOAIAHANQAHANABARQgBAPgHAMQgHAKgLAGIAfA5gAgXgCIAUAAQAGgBAFgCQAFgDACgDQADgFAAgFQAAgGgDgEQgDgFgEgCQgHgDgEABIgUAAg");
-	this.shape_8.setTransform(300.2,26.45);
+	this.shape_8.graphics.f("#14431F").s().p("AAfBPIgfhOIgdBOIgmAAIgyidIAvAAIAZBaIAmhZIAPAAIAmBZIAZhaIAvAAIgxCdg");
+	this.shape_8.setTransform(217.05,26.45);
 
 	this.shape_9 = new cjs.Shape();
-	this.shape_9.graphics.f("#14431F").s().p("AgVBPIAAh3IgsAAIAAgmICDAAIAAAmIgsAAIAAB3g");
-	this.shape_9.setTransform(284.9,26.45);
+	this.shape_9.graphics.f("#14431F").s().p("Ag0BPIAAidIBnAAIAAAkIg7AAIAAAZIA1AAIAAAhIg1AAIAAAbIA9AAIAAAkg");
+	this.shape_9.setTransform(194.575,26.45);
 
 	this.shape_10 = new cjs.Shape();
-	this.shape_10.graphics.f("#14431F").s().p("AgVBPIAAg7Ig4hiIAxAAIAcA6IAdg6IAxAAIg4BiIAAA7g");
-	this.shape_10.setTransform(265.85,26.45);
+	this.shape_10.graphics.f("#14431F").s().p("Ag0BPIAAidIBnAAIAAAkIg7AAIAAAZIA1AAIAAAhIg1AAIAAAbIA9AAIAAAkg");
+	this.shape_10.setTransform(181.625,26.45);
 
 	this.shape_11 = new cjs.Shape();
-	this.shape_11.graphics.f("#14431F").s().p("AAlBPIgJgaIg5AAIgJAaIgvAAIBAidIArAAIBACdgAgTAVIAmAAIgTgzg");
-	this.shape_11.setTransform(251.525,26.45);
+	this.shape_11.graphics.f("#14431F").s().p("AghBNQgOgGgJgMQgHgNAAgQIAuAAQAAAEACAFQADADAEACQAFACADABQAEgBAFgCQAEgBACgDQACgDAAgEQAAgGgDgDQgDgDgGgDIgPgDQgOgEgMgFQgKgEgIgJQgHgKAAgQQAAgRAHgJQAIgMANgFQAPgHASAAQASAAANAHQAOAFAHAMQAHAMAAAQIgtAAQAAgIgEgDQgFgFgFAAQgIABgDADQgFADAAAFQAAAFAEADQAEAFAFABIAOAEIAbAIQALAGAHAIQAIAKAAAQQAAARgIAMQgHAMgPAGQgPAFgTABQgUAAgNgHg");
+	this.shape_11.setTransform(167.775,26.45);
 
 	this.shape_12 = new cjs.Shape();
-	this.shape_12.graphics.f("#14431F").s().p("AhJBPIAAidIBAAAQAYAAASAKQAUAKAKASQALASAAAWQAAAXgLATQgKARgUAKQgRALgZgBgAgdAoIASAAQALAAAJgFQAJgFAGgJQAEgIABgNQgBgMgEgIQgGgJgJgFQgJgFgLAAIgSAAg");
-	this.shape_12.setTransform(235.7,26.45);
+	this.shape_12.graphics.f("#C5FB50").s().p("EgkTAEAQhqAAhLhLQhLhMAAhpQAAhoBLhMQBMhLBpAAMBInAAAQBqAABLBLQBLBMAABoQAABqhLBLQhLBLhqAAg");
+	this.shape_12.setTransform(257.975,25.6);
 
-	this.shape_13 = new cjs.Shape();
-	this.shape_13.graphics.f("#14431F").s().p("AgVBPIAAidIAsAAIAACdg");
-	this.shape_13.setTransform(223.1,26.45);
-
-	this.shape_14 = new cjs.Shape();
-	this.shape_14.graphics.f("#14431F").s().p("AgyBPIAAidIAtAAIAAB2IA4AAIAAAng");
-	this.shape_14.setTransform(213.875,26.45);
-
-	this.shape_15 = new cjs.Shape();
-	this.shape_15.graphics.f("#14431F").s().p("AgtBJQgWgLgJgTQgMgTAAgYQAAgYAMgTQAKgTAVgKQAUgLAZAAQAbAAATALQAUAKAMATQALATAAAYQAAAYgLATQgLATgVALQgTALgbAAQgaAAgTgLgAgVglQgJAFgGALQgFAJAAAMQAAANAFAJQAGAKAJAFQAJAGAMAAQANAAAJgGQAKgFAFgKQAFgKABgMQgBgLgFgKQgGgLgJgFQgKgFgMAAQgLAAgKAFg");
-	this.shape_15.setTransform(197.7,26.475);
-
-	this.shape_16 = new cjs.Shape();
-	this.shape_16.graphics.f("#14431F").s().p("AAZBPIAAg8IgxAAIAAA8IgsAAIAAidIAsAAIAAA5IAxAAIAAg5IAsAAIAACdg");
-	this.shape_16.setTransform(179.725,26.45);
-
-	this.shape_17 = new cjs.Shape();
-	this.shape_17.graphics.f("#14431F").s().p("Ag0BPIAAidIBnAAIAAAkIg7AAIAAAZIA1AAIAAAhIg1AAIAAAbIA9AAIAAAkg");
-	this.shape_17.setTransform(160.275,26.45);
-
-	this.shape_18 = new cjs.Shape();
-	this.shape_18.graphics.f("#14431F").s().p("AATBPIgYgwIgSAAIAAAwIgsAAIAAidIBGAAQARAAAOAGQAOAJAHAMQAIANAAARQAAAQgIALQgGAJgMAHIAfA5gAgXgCIAUAAQAHgBADgCQAFgDADgDQACgFAAgFQAAgFgCgFQgEgFgEgCQgFgDgFABIgUAAg");
-	this.shape_18.setTransform(146.325,26.45);
-
-	this.shape_19 = new cjs.Shape();
-	this.shape_19.graphics.f("#14431F").s().p("AguBJQgVgLgJgTQgMgTAAgYQAAgYAMgTQAKgTAUgKQAVgLAZAAQAbAAATALQAUAKAMATQALATAAAYQAAAYgLATQgLATgVALQgTALgbAAQgZAAgVgLgAgVglQgJAFgGALQgFAJAAAMQAAANAFAJQAGAKAJAFQAJAGAMAAQANAAAJgGQAKgFAFgKQAFgKABgMQgBgLgFgKQgGgLgJgFQgKgFgMAAQgLAAgKAFg");
-	this.shape_19.setTransform(128.5,26.475);
-
-	this.shape_20 = new cjs.Shape();
-	this.shape_20.graphics.f("#14431F").s().p("AA+BPIgNhbIgpBaIgPAAIgqhaIgMBbIgsAAIAZidIArAAIAlBWIAmhWIAsAAIAYCdg");
-	this.shape_20.setTransform(107.95,26.45);
-
-	this.shape_21 = new cjs.Shape();
-	this.shape_21.graphics.f("#C5FB50").s().p("EgkTAEAQhqAAhLhLQhLhMAAhpQAAhoBLhMQBMhLBpAAMBInAAAQBqAABLBLQBLBMAABoQAABqhLBLQhLBLhqAAg");
-	this.shape_21.setTransform(257.975,25.6);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_21},{t:this.shape_20},{t:this.shape_19},{t:this.shape_18},{t:this.shape_17},{t:this.shape_16},{t:this.shape_15},{t:this.shape_14},{t:this.shape_13},{t:this.shape_12},{t:this.shape_11},{t:this.shape_10},{t:this.shape_9},{t:this.shape_8},{t:this.shape_7},{t:this.shape_6},{t:this.shape_5},{t:this.shape_4},{t:this.shape_3},{t:this.shape_2},{t:this.shape_1},{t:this.shape}]}).wait(1));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_12},{t:this.shape_11},{t:this.shape_10},{t:this.shape_9},{t:this.shape_8},{t:this.shape_7},{t:this.shape_6},{t:this.shape_5},{t:this.shape_4},{t:this.shape_3},{t:this.shape_2},{t:this.shape_1},{t:this.shape}]}).wait(1));
 
 	this._renderFirstFrame();
 
